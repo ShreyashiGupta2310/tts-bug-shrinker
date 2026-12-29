@@ -9,5 +9,16 @@
     "must": [{ "word": "साढ़े पाँच", "accept": ["5:30", "साढ़े पाँच", "साढ़े 5"] }] },
   { "type": "hinglish", "text": "Meeting Monday को नहीं, Friday को है",
     "must": [{ "word": "नहीं", "accept": ["नहीं"] },
-             { "word": "Friday", "accept": ["friday", "फ्राइडे"] }] }
+             { "word": "Friday", "accept": ["friday", "फ्राइडे"] }] },
+
+{ "type": "lakh", "text": "आपका बकाया ₹1,05,000 है", "must": [{ "word": "₹1,05,000", "accept": ["105000", "1.05 लाख"] }] },
+  { "type": "fraction", "text": "सवा दो सौ रुपये दे दो", "must": [{ "word": "सवा दो सौ", "accept": ["225", "सवा दो सौ"] }] },
+  { "type": "time", "text": "पौने चार बजे आना", "must": [{ "word": "पौने चार", "accept": ["3:45", "पौने चार"] }] },
+  { "type": "phone", "text": "मेरा नंबर 98765 00123 है", "must": [{ "word": "98765 00123", "accept": ["98765 00123", "9876500123"] }] },
+  { "type": "otp", "text": "आपका OTP 700419 है", "must": [{ "word": "700419", "accept": ["700419", "7 0 0 4 1 9"] }] },
+  { "type": "unit", "text": "बच्चे को 2.5 ml दवा दें", "must": [{ "word": "2.5 ml", "accept": ["2.5 ml", "2.5 एमएल", "ढाई एमएल"] }] },
+  { "type": "date", "text": "आखिरी तारीख 23/11 है", "must": [{ "word": "23/11", "accept": ["23/11", "23 नवंबर","23-11"] }] },
+  { "type": "abbrev", "text": "Dr. Sharma से मिलिए", "must": [{ "word": "Sharma", "accept": ["sharma", "शर्मा"] }] },
+  { "type": "email", "text": "ticket ID AB1907 है", "must": [{ "word": "AB1907", "accept": ["AB1907", "A B 1907", "एबी 1907"] }] },
+  { "type": "long", "text": "अगर कल बारिश हुई तो पैसे मत भेजना, परसों सुबह भेज देना", "must": [{ "word": "मत", "accept": ["मत"] }, { "word": "परसों", "accept": ["परसों"] }] }
 ]

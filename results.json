@@ -45,6 +45,96 @@
     "failed": []
   },
   {
+    "id": 5,
+    "label": "control",
+    "type": "lakh",
+    "wav": "audio/c2b5ede456f5.wav",
+    "ttsMs": 835,
+    "heard": "आपका बकाया ₹1,05,000 है।",
+    "failed": []
+  },
+  {
+    "id": 6,
+    "label": "control",
+    "type": "fraction",
+    "wav": "audio/ccc2f7fb5850.wav",
+    "ttsMs": 308,
+    "heard": "₹225 दे दो।",
+    "failed": []
+  },
+  {
+    "id": 7,
+    "label": "control",
+    "type": "time",
+    "wav": "audio/cedc4945528d.wav",
+    "ttsMs": 292,
+    "heard": "3:45 बजे आना।",
+    "failed": []
+  },
+  {
+    "id": 8,
+    "label": "control",
+    "type": "phone",
+    "wav": "audio/dccff069495f.wav",
+    "ttsMs": 867,
+    "heard": "मेरा number 9876500123 है।",
+    "failed": []
+  },
+  {
+    "id": 9,
+    "label": "control",
+    "type": "otp",
+    "wav": "audio/7df9bc9a0c35.wav",
+    "ttsMs": 653,
+    "heard": "आपका OTP 700419 है।",
+    "failed": []
+  },
+  {
+    "id": 10,
+    "label": "control",
+    "type": "unit",
+    "wav": "audio/ce226422bf3b.wav",
+    "ttsMs": 512,
+    "heard": "बच्चे को 2.5 ml दवा दें।",
+    "failed": []
+  },
+  {
+    "id": 11,
+    "label": "control",
+    "type": "date",
+    "wav": "audio/70efc58cd33a.wav",
+    "ttsMs": 440,
+    "heard": "आखिरी तारीख 23-11 है।",
+    "failed": []
+  },
+  {
+    "id": 12,
+    "label": "control",
+    "type": "abbrev",
+    "wav": "audio/165abb2d5092.wav",
+    "ttsMs": 342,
+    "heard": "Doctor Sharma से मिलिए।",
+    "failed": []
+  },
+  {
+    "id": 13,
+    "label": "control",
+    "type": "email",
+    "wav": "audio/8de626842328.wav",
+    "ttsMs": 536,
+    "heard": "Ticket ID AB1907 है।",
+    "failed": []
+  },
+  {
+    "id": 14,
+    "label": "control",
+    "type": "long",
+    "wav": "audio/b7138c03a72a.wav",
+    "ttsMs": 736,
+    "heard": "अगर कल बारिश हुई तो पैसे मत भेजना, परसों सुबह भेज देना।",
+    "failed": []
+  },
+  {
     "id": 0,
     "label": "beta",
     "type": "amount",
@@ -87,6 +177,96 @@
     "wav": "audio/ec4fdaa9233d.wav",
     "ttsMs": 654,
     "heard": "Meeting Monday को नहीं, Friday को है।",
+    "failed": []
+  },
+  {
+    "id": 5,
+    "label": "beta",
+    "type": "lakh",
+    "wav": "audio/1bb199617633.wav",
+    "ttsMs": 596,
+    "heard": "आपका बकाया ₹1,05,000 है।",
+    "failed": []
+  },
+  {
+    "id": 6,
+    "label": "beta",
+    "type": "fraction",
+    "wav": "audio/e1c6283adfbe.wav",
+    "ttsMs": 502,
+    "heard": "₹225 दे दो।",
+    "failed": []
+  },
+  {
+    "id": 7,
+    "label": "beta",
+    "type": "time",
+    "wav": "audio/21c50c10b918.wav",
+    "ttsMs": 456,
+    "heard": "3:45 बजे आना।",
+    "failed": []
+  },
+  {
+    "id": 8,
+    "label": "beta",
+    "type": "phone",
+    "wav": "audio/28012d5a4bc2.wav",
+    "ttsMs": 970,
+    "heard": "मेरा number 9876500123 है।",
+    "failed": []
+  },
+  {
+    "id": 9,
+    "label": "beta",
+    "type": "otp",
+    "wav": "audio/b7f6e70768f2.wav",
+    "ttsMs": 915,
+    "heard": "आपका OTP 700419 है।",
+    "failed": []
+  },
+  {
+    "id": 10,
+    "label": "beta",
+    "type": "unit",
+    "wav": "audio/f68d04b0ae99.wav",
+    "ttsMs": 901,
+    "heard": "बच्चे को 2.5 ml दवा दें।",
+    "failed": []
+  },
+  {
+    "id": 11,
+    "label": "beta",
+    "type": "date",
+    "wav": "audio/bf10d84ac278.wav",
+    "ttsMs": 712,
+    "heard": "आखरी तारीख 23/11 है।",
+    "failed": []
+  },
+  {
+    "id": 12,
+    "label": "beta",
+    "type": "abbrev",
+    "wav": "audio/54c41dce2d62.wav",
+    "ttsMs": 454,
+    "heard": "Doctor Sharma से मिलिए।",
+    "failed": []
+  },
+  {
+    "id": 13,
+    "label": "beta",
+    "type": "email",
+    "wav": "audio/82ee12119f71.wav",
+    "ttsMs": 752,
+    "heard": "Ticket ID AB1907 है।",
+    "failed": []
+  },
+  {
+    "id": 14,
+    "label": "beta",
+    "type": "long",
+    "wav": "audio/623bc54c40cd.wav",
+    "ttsMs": 840,
+    "heard": "अगर कल बारिश हुई, तो पैसे मत भेजना, परसों सुबह भेज देना।",
     "failed": []
   }
 ]
