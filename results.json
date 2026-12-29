@@ -74,15 +74,6 @@
   {
     "id": 8,
     "label": "control",
-    "type": "phone",
-    "wav": "audio/dccff069495f.wav",
-    "ttsMs": 867,
-    "heard": "मेरा number 9876500123 है।",
-    "failed": []
-  },
-  {
-    "id": 9,
-    "label": "control",
     "type": "otp",
     "wav": "audio/7df9bc9a0c35.wav",
     "ttsMs": 653,
@@ -90,7 +81,7 @@
     "failed": []
   },
   {
-    "id": 10,
+    "id": 9,
     "label": "control",
     "type": "unit",
     "wav": "audio/ce226422bf3b.wav",
@@ -99,7 +90,7 @@
     "failed": []
   },
   {
-    "id": 11,
+    "id": 10,
     "label": "control",
     "type": "date",
     "wav": "audio/70efc58cd33a.wav",
@@ -108,7 +99,7 @@
     "failed": []
   },
   {
-    "id": 12,
+    "id": 11,
     "label": "control",
     "type": "abbrev",
     "wav": "audio/165abb2d5092.wav",
@@ -117,7 +108,7 @@
     "failed": []
   },
   {
-    "id": 13,
+    "id": 12,
     "label": "control",
     "type": "email",
     "wav": "audio/8de626842328.wav",
@@ -126,7 +117,7 @@
     "failed": []
   },
   {
-    "id": 14,
+    "id": 13,
     "label": "control",
     "type": "long",
     "wav": "audio/b7138c03a72a.wav",
@@ -135,7 +126,7 @@
     "failed": []
   },
   {
-    "id": 15,
+    "id": 14,
     "label": "control",
     "type": "hard-amount",
     "wav": "audio/c5cef1ee8ed0.wav",
@@ -146,7 +137,7 @@
     ]
   },
   {
-    "id": 16,
+    "id": 15,
     "label": "control",
     "type": "hard-unit",
     "wav": "audio/c1987e216a7b.wav",
@@ -229,15 +220,6 @@
   {
     "id": 8,
     "label": "beta",
-    "type": "phone",
-    "wav": "audio/28012d5a4bc2.wav",
-    "ttsMs": 970,
-    "heard": "मेरा number 9876500123 है।",
-    "failed": []
-  },
-  {
-    "id": 9,
-    "label": "beta",
     "type": "otp",
     "wav": "audio/b7f6e70768f2.wav",
     "ttsMs": 915,
@@ -245,7 +227,7 @@
     "failed": []
   },
   {
-    "id": 10,
+    "id": 9,
     "label": "beta",
     "type": "unit",
     "wav": "audio/f68d04b0ae99.wav",
@@ -254,7 +236,7 @@
     "failed": []
   },
   {
-    "id": 11,
+    "id": 10,
     "label": "beta",
     "type": "date",
     "wav": "audio/bf10d84ac278.wav",
@@ -263,7 +245,7 @@
     "failed": []
   },
   {
-    "id": 12,
+    "id": 11,
     "label": "beta",
     "type": "abbrev",
     "wav": "audio/54c41dce2d62.wav",
@@ -272,7 +254,7 @@
     "failed": []
   },
   {
-    "id": 13,
+    "id": 12,
     "label": "beta",
     "type": "email",
     "wav": "audio/82ee12119f71.wav",
@@ -281,7 +263,7 @@
     "failed": []
   },
   {
-    "id": 14,
+    "id": 13,
     "label": "beta",
     "type": "long",
     "wav": "audio/623bc54c40cd.wav",
@@ -290,7 +272,7 @@
     "failed": []
   },
   {
-    "id": 15,
+    "id": 14,
     "label": "beta",
     "type": "hard-amount",
     "wav": "audio/ef1c033605c0.wav",
@@ -301,7 +283,7 @@
     ]
   },
   {
-    "id": 16,
+    "id": 15,
     "label": "beta",
     "type": "hard-unit",
     "wav": "audio/d94533af01fa.wav",
