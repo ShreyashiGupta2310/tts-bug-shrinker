@@ -4,25 +4,15 @@ Does a voice model say the important parts of a sentence correctly? This command
 
 Built for the **Sarvam AI Year-End Hackathon**, **Beta Testers** track.
 
-> > **Status: in progress.** Speak and listen work with the control model, and the word checker passes its 2 tests. The beta comparison is not verified yet.
-
 ## The problem
 
-If a voice says the wrong amount, or drops "mat" (don't), the listener may do the wrong thing. Listening to every clip by hand does not scale, so this tool flags suspicious ones.
+If a voice says the wrong amount, or drops "मत" (don't), the listener may do the wrong thing. This tool flags suspicious sentences so a person knows which clips to check.
 
 ## How it works
 
 ```text
-sentence -> TTS -> audio -> speech to text -> check critical words -> pass or fail
+sentence -> TTS -> audio -> speech to text -> check critical words -> pass or flag
 ```
-
-1. A test case lists a sentence and the words that must survive.
-2. A TTS model speaks the sentence.
-3. Saaras writes down what it heard.
-4. Plain code checks for the critical words.
-5. A person listens to each failure, because the transcriber can be wrong too.
-
-## Models
 
 | Job | Model |
 | --- | --- |
@@ -30,13 +20,15 @@ sentence -> TTS -> audio -> speech to text -> check critical words -> pass or fa
 | Control, for comparison | `bulbul:v4-flash` |
 | Speech to text | `saaras:v4` |
 
+Saved audio and transcripts are reused, so reruns do not spend credits again.
+
 ## Setup
 
 Needs Node.js 20.6 or newer and a Sarvam API key.
 
 ```bash
 npm install
-cp .env.example .env   # then fill in your values
+cp .env.example .env                 # then fill in your values
 node --test                          # free, no API calls
 node --env-file=.env eval/run.js     # uses credits
 ```
@@ -45,26 +37,32 @@ Beta model access is private, so its settings are not included.
 
 ## Results
 
-_Not run yet._
+17 sentences, each spoken once per model.
 
-| Model | Sentences | Flagged | Confirmed TTS errors | Listener errors | Unsure |
-| --- | --- | --- | --- | --- | --- |
-| Control | | | | | |
-| Latest TTS | | | | | |
+| Model | Flagged | Average generation time (observed) |
+| --- | --- | --- |
+| `bulbul:v4-flash` (control) | 1 of 17 | 594 ms |
+| Sarvam's latest TTS model | 1 of 17 | 714 ms |
 
-### One failure, made smaller
+I listened to both flagged clips and the audio was correct, so I count them as false alarms, not voice errors.
 
-- Original sentence: _to be added_
-- Smallest sentence that still fails: _to be added_
-- How often it failed: _to be added_
+An earlier false alarm came from my own test: 23/11 was transcribed as 23-11. I fixed the test.
+
+## Shrinker
+
+`src/shrink.js` removes one word at a time and keeps the removal if the failure remains. It is tested with a fake failure. It has not been run on a real one, because I found no confirmed voice error.
 
 ## Feedback for Sarvam
 
-_For each issue: input, expected, what happened, how often._
+1. **Emotion:** I tried `<happy>` and `[LAUGH]`, and could hear both the emotion and the laugh. This was a short test.
+2. **Voices:** there were many voices and emotion options, more than I could explore in the time.
+
 
 ## Limitations
 
-- A small test set written by one person.
-- A flagged failure may come from the transcriber, not the voice.
+- A small test set, with one run per sentence.
+- A flag may come from the transcriber or the test, not the voice.
+- Passing clips were not all reviewed by a person.
 - Word presence is checked, not word order or meaning.
-- Clear pronunciation is not the same as natural-sounding speech.
+- Times are total REST request times, not time to first audio.
+
