@@ -4,7 +4,7 @@ Does a voice model say the important parts of a sentence correctly? This command
 
 Built for the **Sarvam AI Year-End Hackathon**, **Beta Testers** track.
 
-> **Status: in progress.** Results are added only after they have been run and checked.
+> > **Status: in progress.** Speak and listen work with the control model, and the word checker passes its 2 tests. The beta comparison is not verified yet.
 
 ## The problem
 
