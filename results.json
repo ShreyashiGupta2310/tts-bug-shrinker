@@ -1,0 +1,92 @@
+[
+  {
+    "id": 0,
+    "label": "control",
+    "type": "amount",
+    "wav": "audio/22f0de2620ec.wav",
+    "ttsMs": 720,
+    "heard": "मम्मी को ₹5000 भेजो।",
+    "failed": []
+  },
+  {
+    "id": 1,
+    "label": "control",
+    "type": "big-amount",
+    "wav": "audio/2d98d2de8457.wav",
+    "ttsMs": 413,
+    "heard": "उसे ₹1,50,000 देने हैं।",
+    "failed": []
+  },
+  {
+    "id": 2,
+    "label": "control",
+    "type": "negation",
+    "wav": "audio/08af174dc7ad.wav",
+    "ttsMs": 428,
+    "heard": "राहुल को पैसे मत भेजना।",
+    "failed": []
+  },
+  {
+    "id": 3,
+    "label": "control",
+    "type": "time",
+    "wav": "audio/41ede87887c7.wav",
+    "ttsMs": 545,
+    "heard": "कल शाम 5:30 बजे phone करना।",
+    "failed": []
+  },
+  {
+    "id": 4,
+    "label": "control",
+    "type": "hinglish",
+    "wav": "audio/aa3ea75472b2.wav",
+    "ttsMs": 496,
+    "heard": "Meeting Monday को नहीं, Friday को है।",
+    "failed": []
+  },
+  {
+    "id": 0,
+    "label": "beta",
+    "type": "amount",
+    "wav": "audio/95c4a6189d30.wav",
+    "ttsMs": 565,
+    "heard": "Mummy को ₹5000 भेजो।",
+    "failed": []
+  },
+  {
+    "id": 1,
+    "label": "beta",
+    "type": "big-amount",
+    "wav": "audio/16c5a971ff33.wav",
+    "ttsMs": 580,
+    "heard": "उसे ₹1,50,000 देने हैं।",
+    "failed": []
+  },
+  {
+    "id": 2,
+    "label": "beta",
+    "type": "negation",
+    "wav": "audio/64db08c702b9.wav",
+    "ttsMs": 503,
+    "heard": "राहुल को पैसे मत भेजना।",
+    "failed": []
+  },
+  {
+    "id": 3,
+    "label": "beta",
+    "type": "time",
+    "wav": "audio/03daa28f9e0e.wav",
+    "ttsMs": 596,
+    "heard": "कल शाम 5:30 बजे phone करना।",
+    "failed": []
+  },
+  {
+    "id": 4,
+    "label": "beta",
+    "type": "hinglish",
+    "wav": "audio/ec4fdaa9233d.wav",
+    "ttsMs": 654,
+    "heard": "Meeting Monday को नहीं, Friday को है।",
+    "failed": []
+  }
+]
