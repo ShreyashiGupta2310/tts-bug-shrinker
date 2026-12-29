@@ -135,6 +135,26 @@
     "failed": []
   },
   {
+    "id": 15,
+    "label": "control",
+    "type": "hard-amount",
+    "wav": "audio/c5cef1ee8ed0.wav",
+    "ttsMs": 1242,
+    "heard": "कुल ₹10,50,000 में से ₹7,500 लौटाने हैं।",
+    "failed": [
+      "₹10,00,050"
+    ]
+  },
+  {
+    "id": 16,
+    "label": "control",
+    "type": "hard-unit",
+    "wav": "audio/c1987e216a7b.wav",
+    "ttsMs": 735,
+    "heard": "दुकान 3.5 km दूर है, 250 g पनीर लाना।",
+    "failed": []
+  },
+  {
     "id": 0,
     "label": "beta",
     "type": "amount",
@@ -267,6 +287,26 @@
     "wav": "audio/623bc54c40cd.wav",
     "ttsMs": 840,
     "heard": "अगर कल बारिश हुई, तो पैसे मत भेजना, परसों सुबह भेज देना।",
+    "failed": []
+  },
+  {
+    "id": 15,
+    "label": "beta",
+    "type": "hard-amount",
+    "wav": "audio/ef1c033605c0.wav",
+    "ttsMs": 896,
+    "heard": "कुल दस लाख पचास रुपये में से साढ़े सात हज़ार लौटाने हैं।",
+    "failed": [
+      "₹10,00,050"
+    ]
+  },
+  {
+    "id": 16,
+    "label": "beta",
+    "type": "hard-unit",
+    "wav": "audio/d94533af01fa.wav",
+    "ttsMs": 1248,
+    "heard": "दुकान 3.5 की मी दूर है, 250 g पनीर लाना।",
     "failed": []
   }
 ]
